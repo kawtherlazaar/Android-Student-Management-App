@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Student Task Manager</string>
+
+    <!-- Profile -->
+    <string name="student_task_manager">GESTIONNAIRE DES TÂCHES ÉTUDIANTES</string>
+    <string name="my_profile">Mon profil</string>
+    <string name="profile_information">INFORMATIONS DU PROFIL</string>
+    <string name="student">Étudiant</string>
+
+    <!-- Language -->
+    <string name="language">LANGUE</string>
+    <string name="choose_language">Choisissez votre langue préférée</string>
+    <string name="english">Anglais</string>
+    <string name="french">Français</string>
+
+    <!-- Appearance -->
+    <string name="appearance">APPARENCE</string>
+    <string name="dark_mode">Mode sombre</string>
+    <string name="enable_dark_mode">Activer le mode sombre</string>
+
+    <!-- Account -->
+    <string name="account">COMPTE</string>
+    <string name="change_password">Changer le mot de passe</string>
+    <string name="logout">Déconnexion</string>
+
+    <!-- Password -->
+    <string name="password_reset_title">Changer le mot de passe</string>
+    <string name="password_reset_message">Un lien de réinitialisation sera envoyé à :</string>
+    <string name="send_email">Envoyer l\'e-mail</string>
+    <string name="cancel">Annuler</string>
+    <string name="password_email_sent">E-mail de réinitialisation envoyé. Vérifiez votre boîte de réception.</string>
+    <string name="password_email_error">Erreur : %1$s</string>
+
+</resources>

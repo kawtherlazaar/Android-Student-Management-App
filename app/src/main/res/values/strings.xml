@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Student Task Manager</string>
+
+    <!-- Profile -->
+    <string name="student_task_manager">STUDENT TASK MANAGER</string>
+    <string name="my_profile">My Profile</string>
+    <string name="profile_information">PROFILE INFORMATION</string>
+    <string name="student">Student</string>
+
+    <!-- Language -->
+    <string name="language">LANGUAGE</string>
+    <string name="choose_language">Choose your preferred language</string>
+    <string name="english">English</string>
+    <string name="french">French</string>
+
+    <!-- Appearance -->
+    <string name="appearance">APPEARANCE</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="enable_dark_mode">Enable Dark Mode</string>
+
+    <!-- Account -->
+    <string name="account">ACCOUNT</string>
+    <string name="change_password">Change Password</string>
+    <string name="logout">Log Out</string>
+
+    <!-- Password -->
+    <string name="password_reset_title">Change Password</string>
+    <string name="password_reset_message">A password reset link will be sent to:</string>
+    <string name="send_email">Send Email</string>
+    <string name="cancel">Cancel</string>
+    <string name="password_email_sent">Password reset email sent. Check your inbox.</string>
+    <string name="password_email_error">Error: %1$s</string>
+
+</resources>

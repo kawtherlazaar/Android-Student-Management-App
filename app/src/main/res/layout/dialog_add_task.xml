@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create New Task"
+            android:textColor="#244A68"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Organize your studies and stay on track."
+            android:textColor="#7B8D9D"
+            android:textSize="13sp"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Task Title"
+            android:textColor="#244A68"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="7dp" />
+
+        <EditText
+            android:id="@+id/etTaskTitle"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Enter task title"
+            android:padding="14dp"
+            android:backgroundTint="#B8CAD8"
+            android:textColor="#244A68"
+            android:textColorHint="#9AAAB7"
+            android:singleLine="true"
+            android:inputType="textCapSentences" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subject"
+            android:textColor="#244A68"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="7dp" />
+
+        <EditText
+            android:id="@+id/etTaskSubject"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="e.g. Android Development"
+            android:padding="14dp"
+            android:backgroundTint="#B8CAD8"
+            android:textColor="#244A68"
+            android:textColorHint="#9AAAB7"
+            android:singleLine="true"
+            android:inputType="textCapSentences" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textColor="#244A68"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="7dp" />
+
+        <EditText
+            android:id="@+id/etTaskDescription"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="Describe your task..."
+            android:padding="14dp"
+            android:gravity="top"
+            android:backgroundTint="#B8CAD8"
+            android:textColor="#244A68"
+            android:textColorHint="#9AAAB7"
+            android:inputType="textCapSentences|textMultiLine" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Priority"
+            android:textColor="#244A68"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="7dp" />
+
+        <Spinner
+            android:id="@+id/spTaskPriority"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:backgroundTint="#B8CAD8" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Due Date"
+            android:textColor="#244A68"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="7dp" />
+
+        <EditText
+            android:id="@+id/etTaskDueDate"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Select due date"
+            android:padding="14dp"
+            android:focusable="false"
+            android:clickable="true"
+            android:backgroundTint="#B8CAD8"
+            android:textColor="#244A68"
+            android:textColorHint="#9AAAB7" />
+
+    </LinearLayout>
+
+</ScrollView>
